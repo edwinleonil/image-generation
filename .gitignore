@@ -1,0 +1,4 @@
+.venv/
+ideogram4.6/
+outputs/
+__pycache__/
